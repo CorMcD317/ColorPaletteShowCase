@@ -1,0 +1,25 @@
+body{background-color: skyblue}
+h1{ color: midnightblue;
+
+}
+
+h2{ color: #0F4D92
+
+}
+
+h3{ color: rgb(159,14,14);
+
+}
+
+h4{ color: rgba(122,6,181, 0.8);
+
+}
+
+h5{ color: hsl(13deg, 100%, 60%);
+
+}
+
+h6{ color: hsla(342deg, 100%, 60%);
+
+}
+
